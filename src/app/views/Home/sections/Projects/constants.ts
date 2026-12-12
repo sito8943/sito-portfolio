@@ -13,7 +13,13 @@ import { HarbourSpaceDecor } from "./HarbourSpaceDecor";
 import { HarbourSpaceLogo } from "./HarbourSpaceLogo";
 import { InmersoftDecor } from "./InmersoftDecor";
 import { InmersoftLogo } from "./InmersoftLogo";
-import type { Stage, StageBrand, StageId, UniverseProduct } from "./types";
+import type {
+  ContributionPointId,
+  Stage,
+  StageBrand,
+  StageId,
+  UniverseProduct,
+} from "./types";
 
 /** Each stage's identity pieces: its logo and its motifs. */
 export const STAGE_BRANDS: Record<StageId, StageBrand> = {
@@ -25,9 +31,26 @@ export const STAGE_BRANDS: Record<StageId, StageBrand> = {
 /** Role in every stage. A job title, the same in every language. */
 export const ROLE = "Fullstack Developer";
 
+/** Order of the "What I did" points in every stage. */
+export const CONTRIBUTION_POINTS: ContributionPointId[] = [
+  "first",
+  "second",
+  "third",
+];
+
 export const STAGES: Stage[] = [
   {
     id: "inmersoft",
+    built: 8,
+    stack: [
+      "React",
+      "JavaScript",
+      "Tailwind CSS",
+      "Material UI",
+      "Google Cloud",
+      "Supabase",
+      "Figma",
+    ],
     products: [
       {
         id: "descubreTrinidad",
@@ -45,26 +68,33 @@ export const STAGES: Stage[] = [
   },
   {
     id: "aoshield",
-    // Client projects under NDA: no client or tool names, drawn as skeletons, never shown.
-    products: [
-      {
-        id: "aoshieldClientA",
-        image: "",
-        media: "brand",
-        brand: { background: "#1b2150", color: "#fbfbfb" },
-        feature: "clientDashboard",
-      },
-      {
-        id: "aoshieldClientB",
-        image: "",
-        media: "brand",
-        brand: { background: "#1b2150", color: "#fbfbfb" },
-        feature: "clientBoard",
-      },
+    built: 5,
+    stack: [
+      "React",
+      "TypeScript",
+      "Material UI",
+      "C#",
+      "Entity Framework",
+      "SQL Server",
+      "Azure DevOps",
+      "Figma",
     ],
+    // Client work under NDA: no client or tool names, nothing shown, only told in "What I did".
+    confidential: true,
+    products: [],
   },
   {
     id: "harbourSpace",
+    built: 6,
+    stack: [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Laravel",
+      "Docker",
+      "PostgreSQL",
+      "MySQL",
+    ],
     products: [
       {
         id: "harbourSpaceWeb",
@@ -85,7 +115,6 @@ export const STAGES: Stage[] = [
         media: "brand",
         brand: { background: "#3f1f89", color: "#fbfbfb" },
         feature: "internalPreview",
-        count: 2,
       },
     ],
   },
@@ -118,9 +147,17 @@ export const UNIVERSE_PRODUCTS: UniverseProduct[] = [
   },
 ];
 
-/** Every live product in the journey, grouped internal ones included (the Stack highlight counts them). */
+/** Tools behind my own products, for "What I did". */
+export const UNIVERSE_STACK = [
+  "React",
+  "TypeScript",
+  "Vite",
+  "Tailwind CSS",
+  "Supabase",
+  "@sito/ui",
+];
+
+/** Every product I took to production, shown or not (the Stack highlight counts them). */
 export const PRODUCTS_IN_PRODUCTION =
-  STAGES.flatMap((stage) => stage.products).reduce(
-    (total, product) => total + (product.count ?? 1),
-    0,
-  ) + UNIVERSE_PRODUCTS.length;
+  STAGES.reduce((total, stage) => total + stage.built, 0) +
+  UNIVERSE_PRODUCTS.length;

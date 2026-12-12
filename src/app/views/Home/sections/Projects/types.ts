@@ -24,16 +24,24 @@ export type Product = {
   /** No public site (internal tools): the chapter has no "visit" link. */
   link?: string;
   /** A live piece drawn large in the middle of the chapter. */
-  feature?: "internalPreview" | "clientDashboard" | "clientBoard";
-  /** Live products this chapter stands for (internal tools grouped in one), 1 by default. */
-  count?: number;
+  feature?: "internalPreview";
 };
 
-/** A career stage: the company's intro, then its products as stacked panels. */
+/** A career stage: the company's intro, what I did there, then its products as stacked panels. */
 export type Stage = {
   id: StageId;
+  /** Products I took to production there, the ones not shown included. */
+  built: number;
+  /** Tools used there, for "What I did". */
+  stack: string[];
+  /** Work under NDA: no product chapters, "What I did" carries a note saying why. */
+  confidential?: boolean;
   products: Product[];
 };
+
+/** Key of each "What I did" point, under `…contribution.points`. */
+export type ContributionPointId =
+  keyof ProjectsCopy["stages"][StageId]["contribution"]["points"];
 
 /** A stage's identity pieces, drawn in its intro. */
 export type StageBrand = {

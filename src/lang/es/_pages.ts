@@ -139,10 +139,12 @@ export const _pages: Resources["_pages"] = {
     },
     projects: {
       title: "Trayectoria",
-      lead: "Tres etapas: de construir para otros a construir mis propios productos.",
+      lead: "Cuatro etapas: de construir para otros a construir mis propios productos.",
       stageLabel: "Etapa {{number}}",
       visit: "Visitar sitio",
       confidential: "Confidencial",
+      confidentialNote:
+        "Software a medida para clientes, bajo confidencialidad: puedo contar lo que hice, pero no enseñarlo.",
       privateAccess: "Acceso privado",
       labels: {
         role: "Rol",
@@ -150,6 +152,8 @@ export const _pages: Resources["_pages"] = {
         place: "Lugar",
         kind: "Proyecto",
         status: "Estado",
+        contribution: "Mi aporte",
+        stack: "Stack",
       },
       universe: {
         name: "Sito Universe",
@@ -158,6 +162,24 @@ export const _pages: Resources["_pages"] = {
           "De la idea al despliegue: productos propios, diseñados y construidos por mí.",
         kind: "Proyectos personales",
         status: "En producción",
+        contribution: {
+          summary:
+            "Mis propios productos: los diseño, los construyo, los publico y los mantengo.",
+          points: {
+            first: {
+              title: "Mi propia librería de UI",
+              text: "@sito/ui, publicada en npm, es la base común de una docena de mis apps.",
+            },
+            second: {
+              title: "Releases con método",
+              text: "Cada versión tiene su rama, su changelog y pasa CI antes de salir.",
+            },
+            third: {
+              title: "Con IA dentro",
+              text: "Sito Presentation Deck deja que un agente de IA escriba presentaciones directamente en la biblioteca de un equipo.",
+            },
+          },
+        },
         products: {
           sitoWallet: {
             title: "Sito Wallet",
@@ -184,6 +206,24 @@ export const _pages: Resources["_pages"] = {
             "Turismo creativo y sostenible con tecnología, desde Santiago de Cuba.",
           period: "Jun 2021 — Oct 2023",
           place: "Santiago de Cuba · Híbrido",
+          contribution: {
+            summary:
+              "Construí webs completas de principio a fin: diseño, API, panel y despliegue.",
+            points: {
+              first: {
+                title: "Más de 8 webs en producción",
+                text: "Cada una con su API REST y su panel de administración, para que cada cliente gestione su contenido por su cuenta.",
+              },
+              second: {
+                title: "Lideré 4 proyectos",
+                text: "Planifiqué los sprints y repartí el trabajo del equipo.",
+              },
+              third: {
+                title: "Del diseño al servidor",
+                text: "Diseñé las interfaces en Figma y las desplegué en Google Cloud, VPS y Supabase.",
+              },
+            },
+          },
         },
         aoshield: {
           name: "AOShield",
@@ -191,6 +231,24 @@ export const _pages: Resources["_pages"] = {
           about: "Soluciones de TI para empresas de Canadá, desde Edmonton.",
           period: "Oct 2023 — Feb 2026",
           place: "Canadá · Remoto",
+          contribution: {
+            summary:
+              "Desarrollador fullstack en remoto para un equipo de Canadá, en varios proyectos de software.",
+            points: {
+              first: {
+                title: "Desarrollo entre proyectos",
+                text: "Contribuí a varios proyectos, también en la planificación de sprints y la gestión de tareas.",
+              },
+              second: {
+                title: "De Figma a producción",
+                text: "Diseñé la experiencia de usuario y la construí con React y TypeScript.",
+              },
+              third: {
+                title: "Backend en .NET",
+                text: "APIs en C# con Entity Framework y SQL Server, con el trabajo organizado en Azure DevOps.",
+              },
+            },
+          },
         },
         harbourSpace: {
           name: "Harbour.Space",
@@ -198,6 +256,24 @@ export const _pages: Resources["_pages"] = {
           about: "Tecnología, emprendimiento y diseño en Barcelona y Bangkok.",
           period: "Sep 2025 — Actualidad",
           place: "Barcelona · Prácticas",
+          contribution: {
+            summary:
+              "Construyo y mantengo las plataformas de Harbour.Space, de la web pública a sus herramientas internas.",
+            points: {
+              first: {
+                title: "6 productos en producción",
+                text: "La web pública y las herramientas internas para equipo y estudiantes: frontends, paneles y backends.",
+              },
+              second: {
+                title: "Fullstack en muchos repos",
+                text: "Interfaces en React y TypeScript; backends en Laravel con Docker, PostgreSQL y MySQL.",
+              },
+              third: {
+                title: "Programación agéntica",
+                text: "Uso Claude Code y Codex a diario para construir, depurar y refactorizar más rápido.",
+              },
+            },
+          },
         },
       },
       products: {
@@ -210,16 +286,6 @@ export const _pages: Resources["_pages"] = {
           title: "Inmersoft",
           kind: "Landing page",
           text: "La web de la propia Inmersoft: soluciones digitales para ciudades, museos y hoteles.",
-        },
-        aoshieldClientA: {
-          title: "Plataforma a medida",
-          kind: "Proyecto para cliente",
-          text: "Una plataforma web hecha a medida para un cliente de AOShield. Está bajo acuerdo de confidencialidad, así que no puedo mostrar nombres ni pantallas.",
-        },
-        aoshieldClientB: {
-          title: "Aplicación de gestión",
-          kind: "Proyecto para cliente",
-          text: "Una aplicación de gestión para otro cliente de AOShield. También confidencial: aquí solo puedo contar que existe y que la construí.",
         },
         harbourSpaceWeb: {
           title: "Harbour.Space",
