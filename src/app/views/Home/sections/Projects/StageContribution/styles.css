@@ -1,0 +1,81 @@
+@layer components {
+  /* Summary and stack on the left, the points on the right; stacked on mobile. */
+  .stage-contribution {
+    @apply mx-auto grid max-w-5xl grid-cols-[2fr_3fr] gap-x-16 gap-y-10 px-6 py-24 md:grid-cols-1 md:py-16;
+    --contribution-accent: var(--color-slight-text);
+  }
+
+  .stage-contribution-head {
+    @apply flex flex-col gap-5;
+  }
+
+  .stage-contribution-label {
+    @apply text-xs font-medium uppercase tracking-[0.3em];
+    color: var(--contribution-accent);
+  }
+
+  .stage-contribution-summary {
+    @apply text-2xl font-semibold leading-snug text-balance md:text-xl;
+  }
+
+  /* Work under NDA: a quiet line, a lock badge in front. Nothing to click, so no box. */
+  .stage-contribution-note {
+    @apply flex flex-col items-start gap-2 text-sm leading-relaxed text-white-hover;
+  }
+
+  .stage-contribution-badge {
+    @apply inline-flex items-center gap-2 text-xs font-medium uppercase tracking-[0.2em];
+    color: var(--contribution-accent);
+  }
+
+  .stage-contribution-stack {
+    @apply mt-2 flex flex-col gap-2;
+  }
+
+  .stage-contribution-stack-label {
+    @apply text-[0.7rem] uppercase tracking-[0.2em] text-muted;
+  }
+
+  .stage-contribution-stack-list {
+    @apply flex flex-wrap gap-x-3 gap-y-1 text-sm text-white-hover;
+  }
+
+  .stage-contribution-stack-list li:not(:last-child)::after {
+    @apply ml-3 text-placeholder-dark;
+    content: "·";
+  }
+
+  .stage-contribution-points {
+    @apply flex flex-col gap-8;
+  }
+
+  .stage-contribution-point {
+    @apply grid grid-cols-[auto_1fr] gap-x-5;
+  }
+
+  .stage-contribution-number {
+    @apply pt-0.5 text-sm font-semibold tabular-nums;
+    color: var(--contribution-accent);
+  }
+
+  .stage-contribution-title {
+    @apply text-lg font-semibold;
+  }
+
+  .stage-contribution-text {
+    @apply mt-1 leading-relaxed text-white-hover;
+  }
+
+  /* Each company's accent, the same its intro uses for the label. */
+  .stage-contribution[data-brand="inmersoft"] {
+    --contribution-accent: #4aa1eb;
+  }
+
+  .stage-contribution[data-brand="aoshield"] {
+    --contribution-accent: #a3adf0;
+  }
+
+  .stage-contribution[data-brand="harbourSpace"] {
+    --contribution-accent: oklch(0.795 0.114 293.3);
+  }
+}

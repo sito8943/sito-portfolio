@@ -37,6 +37,8 @@
 @import "../../../app/views/Home/sections/Projects/styles.css";
 @import "../../../app/views/Home/sections/Projects/StageIntro/styles.css";
 @import "../../../app/views/Home/sections/Projects/StageIntro/animations.css";
+@import "../../../app/views/Home/sections/Projects/StageContribution/styles.css";
+@import "../../../app/views/Home/sections/Projects/StageContribution/animations.css";
 @import "../../../app/views/Home/sections/Projects/InmersoftDecor/styles.css";
 @import "../../../app/views/Home/sections/Projects/InmersoftDecor/animations.css";
 @import "../../../app/views/Home/sections/Projects/AOShieldDecor/styles.css";
