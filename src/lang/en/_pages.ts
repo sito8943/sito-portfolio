@@ -138,10 +138,12 @@ export const _pages = {
     },
     projects: {
       title: "Journey",
-      lead: "Three stages: from building for others to building my own products.",
+      lead: "Four stages: from building for others to building my own products.",
       stageLabel: "Stage {{number}}",
       visit: "Visit site",
       confidential: "Confidential",
+      confidentialNote:
+        "Custom software for clients, under confidentiality: I can tell what I did, but not show it.",
       privateAccess: "Private access",
       labels: {
         role: "Role",
@@ -149,6 +151,8 @@ export const _pages = {
         place: "Place",
         kind: "Project",
         status: "Status",
+        contribution: "What I did",
+        stack: "Stack",
       },
       universe: {
         name: "Sito Universe",
@@ -157,6 +161,23 @@ export const _pages = {
           "From idea to deploy: my own products, designed and built by me.",
         kind: "Personal projects",
         status: "In production",
+        contribution: {
+          summary: "My own products: I design, build, ship and maintain them.",
+          points: {
+            first: {
+              title: "My own UI library",
+              text: "@sito/ui, published on npm, is the shared base of about a dozen of my apps.",
+            },
+            second: {
+              title: "Releases with method",
+              text: "Every version gets its branch, a changelog and CI checks before it goes out.",
+            },
+            third: {
+              title: "AI inside",
+              text: "Sito Presentation Deck lets an AI agent write presentations straight into a team's library.",
+            },
+          },
+        },
         products: {
           sitoWallet: {
             title: "Sito Wallet",
@@ -183,6 +204,24 @@ export const _pages = {
             "Creative, sustainable tourism through technology, from Santiago de Cuba.",
           period: "Jun 2021 — Oct 2023",
           place: "Santiago de Cuba · Hybrid",
+          contribution: {
+            summary:
+              "Built complete websites end to end: design, API, admin panel and deploy.",
+            points: {
+              first: {
+                title: "8+ websites in production",
+                text: "Each with its own REST API and admin panel, so every client runs their content on their own.",
+              },
+              second: {
+                title: "Led 4 projects",
+                text: "I planned sprints and split the work across the team.",
+              },
+              third: {
+                title: "From design to server",
+                text: "I designed the interfaces in Figma and deployed them to Google Cloud, VPS and Supabase.",
+              },
+            },
+          },
         },
         aoshield: {
           name: "AOShield",
@@ -190,6 +229,24 @@ export const _pages = {
           about: "IT solutions for Canadian businesses, from Edmonton.",
           period: "Oct 2023 — Feb 2026",
           place: "Canada · Remote",
+          contribution: {
+            summary:
+              "Remote fullstack developer for a Canadian team, contributing to several software projects.",
+            points: {
+              first: {
+                title: "Cross-project development",
+                text: "I contributed to several projects, sprint planning and task management included.",
+              },
+              second: {
+                title: "From Figma to production",
+                text: "I designed the user experience and built it with React and TypeScript.",
+              },
+              third: {
+                title: ".NET backend",
+                text: "APIs in C# with Entity Framework and SQL Server, with the work run on Azure DevOps.",
+              },
+            },
+          },
         },
         harbourSpace: {
           name: "Harbour.Space",
@@ -198,6 +255,24 @@ export const _pages = {
             "Technology, entrepreneurship and design in Barcelona and Bangkok.",
           period: "Sep 2025 — Present",
           place: "Barcelona · Internship",
+          contribution: {
+            summary:
+              "I build and maintain Harbour.Space's platforms, from the public website to its internal tools.",
+            points: {
+              first: {
+                title: "6 products in production",
+                text: "The public website and the internal tools for staff and students: frontends, admin panels and backends.",
+              },
+              second: {
+                title: "Fullstack across many repos",
+                text: "Interfaces in React and TypeScript; backends in Laravel with Docker, PostgreSQL and MySQL.",
+              },
+              third: {
+                title: "Agentic coding",
+                text: "I use Claude Code and Codex every day to build, debug and refactor faster.",
+              },
+            },
+          },
         },
       },
       products: {
@@ -210,16 +285,6 @@ export const _pages = {
           title: "Inmersoft",
           kind: "Landing page",
           text: "Inmersoft's own website: digital solutions for cities, museums and hotels.",
-        },
-        aoshieldClientA: {
-          title: "Custom platform",
-          kind: "Client project",
-          text: "A custom web platform built for one of AOShield's clients. It's under a confidentiality agreement, so I can't show names or screens.",
-        },
-        aoshieldClientB: {
-          title: "Management app",
-          kind: "Client project",
-          text: "A management app for another AOShield client. Also confidential: here I can only say it exists and that I built it.",
         },
         harbourSpaceWeb: {
           title: "Harbour.Space",

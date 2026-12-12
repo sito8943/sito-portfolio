@@ -2,16 +2,17 @@ import { useTranslation } from "@/features/i18n";
 
 import { SECTIONS } from "@/shared/config";
 
-import { ROLE, STAGE_BRANDS, STAGES } from "./constants";
+import { CONTRIBUTION_POINTS, ROLE, STAGE_BRANDS, STAGES } from "./constants";
 import { ProductPanel } from "./ProductPanel";
-import { ClientPreview } from "./ClientPreview";
 import { InternalPreview } from "./InternalPreview";
+import { StageContribution } from "./StageContribution";
 import { StageIntro } from "./StageIntro";
 import { UniverseStage } from "./UniverseStage";
 
 /**
- * Career in stages: each opens with the company's intro in its own identity, then its
- * products as full-screen panels that stack while scrolling.
+ * Career in stages: each opens with the company's intro in its own identity, then what I did
+ * there (first, it is what hiring people look for), then its products as full-screen panels
+ * that stack while scrolling.
  */
 export function Projects() {
   const { t } = useTranslation();
@@ -21,6 +22,8 @@ export function Projects() {
     period: t("_pages:home.projects.labels.period"),
     place: t("_pages:home.projects.labels.place"),
     kind: t("_pages:home.projects.labels.kind"),
+    contribution: t("_pages:home.projects.labels.contribution"),
+    stack: t("_pages:home.projects.labels.stack"),
   };
 
   return (
@@ -56,54 +59,73 @@ export function Projects() {
                 },
               ]}
             />
-            <div className="projects-panels">
-              {stage.products.map((product) => {
-                const title = t(
-                  `_pages:home.projects.products.${product.id}.title`,
-                );
-                const kind = t(
-                  `_pages:home.projects.products.${product.id}.kind`,
-                );
-                return (
-                  <ProductPanel
-                    key={product.id}
-                    eyebrow={`${name} · ${kind}`}
-                    title={title}
-                    text={t(`_pages:home.projects.products.${product.id}.text`)}
-                    image={product.image}
-                    video={product.video}
-                    brand={product.brand}
-                    feature={
-                      product.feature === "internalPreview" ? (
-                        <InternalPreview
-                          badge={t("_pages:home.projects.privateAccess")}
-                        />
-                      ) : product.feature === "clientDashboard" ||
-                        product.feature === "clientBoard" ? (
-                        <ClientPreview
-                          variant={
-                            product.feature === "clientDashboard"
-                              ? "dashboard"
-                              : "board"
-                          }
-                          badge={t("_pages:home.projects.confidential")}
-                        />
-                      ) : null
+            <StageContribution
+              brand={stage.id}
+              label={labels.contribution}
+              summary={t(
+                `_pages:home.projects.stages.${stage.id}.contribution.summary`,
+              )}
+              points={CONTRIBUTION_POINTS.map((point) => ({
+                title: t(
+                  `_pages:home.projects.stages.${stage.id}.contribution.points.${point}.title`,
+                ),
+                text: t(
+                  `_pages:home.projects.stages.${stage.id}.contribution.points.${point}.text`,
+                ),
+              }))}
+              stackLabel={labels.stack}
+              stack={stage.stack}
+              note={
+                stage.confidential
+                  ? {
+                      badge: t("_pages:home.projects.confidential"),
+                      text: t("_pages:home.projects.confidentialNote"),
                     }
-                    hideTitle={product.hideTitle}
-                    alt={title}
-                    media={product.media}
-                    link={product.link}
-                    visitLabel={t("_pages:home.projects.visit")}
-                    facts={[
-                      { label: labels.role, value: ROLE },
-                      { label: labels.kind, value: kind },
-                      { label: labels.period, value: period },
-                    ]}
-                  />
-                );
-              })}
-            </div>
+                  : undefined
+              }
+            />
+            {stage.products.length > 0 && (
+              <div className="projects-panels">
+                {stage.products.map((product) => {
+                  const title = t(
+                    `_pages:home.projects.products.${product.id}.title`,
+                  );
+                  const kind = t(
+                    `_pages:home.projects.products.${product.id}.kind`,
+                  );
+                  return (
+                    <ProductPanel
+                      key={product.id}
+                      eyebrow={`${name} · ${kind}`}
+                      title={title}
+                      text={t(
+                        `_pages:home.projects.products.${product.id}.text`,
+                      )}
+                      image={product.image}
+                      video={product.video}
+                      brand={product.brand}
+                      feature={
+                        product.feature === "internalPreview" ? (
+                          <InternalPreview
+                            badge={t("_pages:home.projects.privateAccess")}
+                          />
+                        ) : null
+                      }
+                      hideTitle={product.hideTitle}
+                      alt={title}
+                      media={product.media}
+                      link={product.link}
+                      visitLabel={t("_pages:home.projects.visit")}
+                      facts={[
+                        { label: labels.role, value: ROLE },
+                        { label: labels.kind, value: kind },
+                        { label: labels.period, value: period },
+                      ]}
+                    />
+                  );
+                })}
+              </div>
+            )}
           </div>
         );
       })}
