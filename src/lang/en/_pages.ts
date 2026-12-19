@@ -169,8 +169,8 @@ export const _pages = {
               text: "@sito/ui, published on npm, is the shared base of about a dozen of my apps.",
             },
             second: {
-              title: "Releases with method",
-              text: "Every version gets its branch, a changelog and CI checks before it goes out.",
+              title: "Releases that hold",
+              text: "3,705 changes shipped in the last year, none rolled back. Every version gets its branch, a changelog and CI before it goes out.",
             },
             third: {
               title: "AI inside",
@@ -268,8 +268,8 @@ export const _pages = {
                 text: "Interfaces in React and TypeScript; backends in Laravel with Docker, PostgreSQL and MySQL.",
               },
               third: {
-                title: "Agentic coding",
-                text: "I use Claude Code and Codex every day to build, debug and refactor faster.",
+                title: "Fast with AI, without breaking",
+                text: "I build with Claude Code and Codex every day. Of 404 changes shipped, only 1 was rolled back.",
               },
             },
           },

@@ -171,8 +171,8 @@ export const _pages: Resources["_pages"] = {
               text: "@sito/ui, publicada en npm, es la base común de una docena de mis apps.",
             },
             second: {
-              title: "Releases con método",
-              text: "Cada versión tiene su rama, su changelog y pasa CI antes de salir.",
+              title: "Releases que aguantan",
+              text: "3705 cambios publicados en el último año, ninguno revertido. Cada versión tiene su rama, su changelog y pasa CI antes de salir.",
             },
             third: {
               title: "Con IA dentro",
@@ -269,8 +269,8 @@ export const _pages: Resources["_pages"] = {
                 text: "Interfaces en React y TypeScript; backends en Laravel con Docker, PostgreSQL y MySQL.",
               },
               third: {
-                title: "Programación agéntica",
-                text: "Uso Claude Code y Codex a diario para construir, depurar y refactorizar más rápido.",
+                title: "Rápido con IA, sin romper",
+                text: "Construyo con Claude Code y Codex a diario. De 404 cambios publicados, solo 1 se revirtió.",
               },
             },
           },
