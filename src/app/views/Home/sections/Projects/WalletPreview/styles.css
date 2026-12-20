@@ -21,11 +21,13 @@
     --ip-title: #3d5f56;
   }
 
-  /* Keep the 16:10 box on narrow screens too (the phone is sized against it). */
+  /* Keep the 16:10 box on narrow screens too (the phone is sized against it), but never
+     taller than the stage (short laptop screens), or it spills over the title. */
   .wallet-preview,
   .notas-preview,
   .deck-preview {
-    @apply h-auto w-full max-w-[41.6rem];
+    @apply h-auto max-w-[41.6rem];
+    width: min(100%, 160cqh);
   }
 
   /* Phone, front left: the app as most people use it. */
