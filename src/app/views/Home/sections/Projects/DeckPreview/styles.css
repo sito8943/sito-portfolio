@@ -146,7 +146,7 @@
     );
   }
 
-  /* App icon, up on the right over the free corner. */
+  /* App icon, up on the right over the free corner: white tile with the navy mark, as on the web. */
   .deck-preview-icon {
     @apply absolute z-20 grid place-items-center;
     right: 0;
@@ -154,8 +154,8 @@
     width: 12cqw;
     height: 12cqw;
     border-radius: 3cqw;
-    color: #fbfbfb;
-    background-color: #3d7d74;
+    color: #041e42;
+    background-color: #ffffff;
     box-shadow:
       0 0 0 1px rgb(255 255 255 / 22%),
       0 1.6cqw 4cqw rgb(2 10 30 / 50%);
