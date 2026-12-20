@@ -172,7 +172,7 @@ export const _pages: Resources["_pages"] = {
             },
             second: {
               title: "Releases que aguantan",
-              text: "3705 cambios publicados en el último año, ninguno revertido. Cada versión tiene su rama, su changelog y pasa CI antes de salir.",
+              text: "3705 cambios publicados en el último año, ninguno revertido, y el 74% no necesitó ningún arreglo en sus primeros 30 días. Cada versión tiene su rama, su changelog y pasa CI antes de salir.",
             },
             third: {
               title: "Su propio servidor MCP",
@@ -269,8 +269,8 @@ export const _pages: Resources["_pages"] = {
                 text: "Interfaces en React y TypeScript; backends en Laravel con Docker, PostgreSQL y MySQL.",
               },
               third: {
-                title: "Rápido con IA, sin romper",
-                text: "Construyo con Claude Code y Codex a diario. De 404 cambios publicados, solo 1 se revirtió.",
+                title: "Rápido con IA, fácil de deshacer",
+                text: "Construyo con Claude Code y Codex a diario. De 404 cambios publicados, 2 se revirtieron, en 45 minutos y en menos de 3 horas. El 70% no necesitó ningún arreglo en sus primeros 30 días.",
               },
             },
           },
