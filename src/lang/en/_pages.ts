@@ -170,11 +170,11 @@ export const _pages = {
             },
             second: {
               title: "Releases that hold",
-              text: "3,705 changes shipped in the last year, none rolled back. Every version gets its branch, a changelog and CI before it goes out.",
+              text: "3,705 changes shipped in the last year, none rolled back, and 74% needed no fix in their first 30 days. Every version gets its branch, a changelog and CI before it goes out.",
             },
             third: {
-              title: "AI inside",
-              text: "Sito Presentation Deck lets an AI agent write presentations straight into a team's library.",
+              title: "Its own MCP server",
+              text: "Sito Presentation Deck exposes an MCP server, so an AI agent like Claude or ChatGPT can build and edit a team's presentations.",
             },
           },
         },
@@ -206,7 +206,7 @@ export const _pages = {
           place: "Santiago de Cuba · Hybrid",
           contribution: {
             summary:
-              "Built complete websites end to end: design, API, admin panel and deploy.",
+              "Built complete websites end to end, all written by hand, without AI: design, API, admin panel and deploy.",
             points: {
               first: {
                 title: "8+ websites in production",
@@ -231,7 +231,7 @@ export const _pages = {
           place: "Canada · Remote",
           contribution: {
             summary:
-              "Remote fullstack developer for a Canadian team, contributing to several software projects.",
+              "Remote fullstack developer for a Canadian team, contributing to several software projects. I wrote the code myself; I used ChatGPT only for documentation.",
             points: {
               first: {
                 title: "Cross-project development",
@@ -268,8 +268,8 @@ export const _pages = {
                 text: "Interfaces in React and TypeScript; backends in Laravel with Docker, PostgreSQL and MySQL.",
               },
               third: {
-                title: "Fast with AI, without breaking",
-                text: "I build with Claude Code and Codex every day. Of 404 changes shipped, only 1 was rolled back.",
+                title: "Fast with AI, easy to undo",
+                text: "I build with Claude Code and Codex every day. Of 404 changes shipped, 2 were rolled back, in 45 minutes and in under 3 hours. 70% needed no fix in their first 30 days.",
               },
             },
           },

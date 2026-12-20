@@ -172,11 +172,11 @@ export const _pages: Resources["_pages"] = {
             },
             second: {
               title: "Releases que aguantan",
-              text: "3705 cambios publicados en el último año, ninguno revertido. Cada versión tiene su rama, su changelog y pasa CI antes de salir.",
+              text: "3705 cambios publicados en el último año, ninguno revertido, y el 74% no necesitó ningún arreglo en sus primeros 30 días. Cada versión tiene su rama, su changelog y pasa CI antes de salir.",
             },
             third: {
-              title: "Con IA dentro",
-              text: "Sito Presentation Deck deja que un agente de IA escriba presentaciones directamente en la biblioteca de un equipo.",
+              title: "Su propio servidor MCP",
+              text: "Sito Presentation Deck expone un servidor MCP: un agente de IA como Claude o ChatGPT puede crear y editar las presentaciones de un equipo.",
             },
           },
         },
@@ -208,7 +208,7 @@ export const _pages: Resources["_pages"] = {
           place: "Santiago de Cuba · Híbrido",
           contribution: {
             summary:
-              "Construí webs completas de principio a fin: diseño, API, panel y despliegue.",
+              "Construí webs completas de principio a fin, todo escrito a mano, sin IA: diseño, API, panel y despliegue.",
             points: {
               first: {
                 title: "Más de 8 webs en producción",
@@ -233,7 +233,7 @@ export const _pages: Resources["_pages"] = {
           place: "Canadá · Remoto",
           contribution: {
             summary:
-              "Desarrollador fullstack en remoto para un equipo de Canadá, en varios proyectos de software.",
+              "Desarrollador fullstack en remoto para un equipo de Canadá, en varios proyectos de software. El código lo escribí yo; ChatGPT solo lo usé para la documentación.",
             points: {
               first: {
                 title: "Desarrollo entre proyectos",
@@ -269,8 +269,8 @@ export const _pages: Resources["_pages"] = {
                 text: "Interfaces en React y TypeScript; backends en Laravel con Docker, PostgreSQL y MySQL.",
               },
               third: {
-                title: "Rápido con IA, sin romper",
-                text: "Construyo con Claude Code y Codex a diario. De 404 cambios publicados, solo 1 se revirtió.",
+                title: "Rápido con IA, fácil de deshacer",
+                text: "Construyo con Claude Code y Codex a diario. De 404 cambios publicados, 2 se revirtieron, en 45 minutos y en menos de 3 horas. El 70% no necesitó ningún arreglo en sus primeros 30 días.",
               },
             },
           },

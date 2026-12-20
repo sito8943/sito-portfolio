@@ -58,6 +58,8 @@
   /* Light sites sit in a browser frame, in the room between the heading and the facts. */
   .product-panel-stage {
     @apply flex min-h-0 flex-1 items-center justify-center py-6;
+    /* Size container, so a preview can cap its width by the room left (cqh). */
+    container-type: size;
   }
 
   .product-panel-frame {
