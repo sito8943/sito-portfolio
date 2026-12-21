@@ -269,7 +269,7 @@ export const _pages = {
               },
               third: {
                 title: "Fast with AI, easy to undo",
-                text: "I build with Claude Code and Codex every day. Of 405 changes shipped, 2 were rolled back, in 45 minutes and in under 3 hours, and 1 bug was fixed in 32 minutes. 70% needed no fix in their first 30 days.",
+                text: "I build with Claude Code and Codex every day. Of 407 changes shipped, 3 needed a quick recovery, all within 32 minutes to 3 hours. 70% needed no fix in their first 30 days.",
               },
             },
           },
