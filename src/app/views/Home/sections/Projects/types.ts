@@ -59,5 +59,5 @@ export type UniverseProduct = {
   image: string;
   brand?: ProductBrand;
   /** A live showcase piece drawn large in its chapter. */
-  feature?: "deck" | "wallet" | "notas";
+  feature?: "deck" | "wallet" | "notas" | "fileBrowser";
 };

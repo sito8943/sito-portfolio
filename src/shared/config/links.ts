@@ -21,6 +21,7 @@ export const LINKS = {
   SITO_WALLET: "https://wallet.sito8943.com/",
   SITO_NOTAS: "https://notas.sito8943.com/",
   SITO_DECK: "https://deck.sito8943.com/",
+  SITO_FILE_BROWSER: "https://github.com/sito8943/sito-file-browser",
 
   // Skills / Tech
   REACT: import.meta.env.VITE_LINK_REACT || "https://reactjs.org/",

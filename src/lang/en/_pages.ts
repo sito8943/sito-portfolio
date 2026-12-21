@@ -194,6 +194,11 @@ export const _pages = {
             kind: "Presentations",
             text: "Presentations your AI agent writes straight into your team's library.",
           },
+          sitoFileBrowser: {
+            title: "Sito File Browser",
+            kind: "Desktop app",
+            text: "A fast file browser for macOS, with tabs and remote folders. When I find a bug I fix it in about a minute and ship it as a hotfix.",
+          },
         },
       },
       stages: {

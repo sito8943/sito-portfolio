@@ -196,6 +196,11 @@ export const _pages: Resources["_pages"] = {
             kind: "Presentaciones",
             text: "Presentaciones que tu agente de IA escribe directamente en la biblioteca de tu equipo.",
           },
+          sitoFileBrowser: {
+            title: "Sito File Browser",
+            kind: "App de escritorio",
+            text: "Un explorador de archivos rápido para macOS, con pestañas y carpetas remotas. Cuando encuentro un bug lo arreglo en un minuto y lo publico como hotfix.",
+          },
         },
       },
       stages: {

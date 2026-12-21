@@ -11,6 +11,7 @@ import { SitoUniverseLogo } from "../SitoUniverseLogo";
 import { StageContribution } from "../StageContribution";
 import { StageIntro } from "../StageIntro";
 import { DeckPreview } from "../DeckPreview";
+import { FileBrowserPreview } from "../FileBrowserPreview";
 import { NotasPreview } from "../NotasPreview";
 import { ProductPanel } from "../ProductPanel";
 import { WalletPreview } from "../WalletPreview";
@@ -83,6 +84,8 @@ export function UniverseStage({ number }: { number: number }) {
                   <WalletPreview />
                 ) : product.feature === "notas" ? (
                   <NotasPreview />
+                ) : product.feature === "fileBrowser" ? (
+                  <FileBrowserPreview />
                 ) : null
               }
               alt={title}

@@ -1,0 +1,59 @@
+/* Sito File Browser in use, only while on screen ([data-on]). Reduced motion turns it off
+   (base.css). */
+
+/* A selection box is dragged from one corner over a block of tiles, held, then fades. */
+@keyframes fb-sweep {
+  0% {
+    opacity: 0;
+    scale: 0 0;
+  }
+
+  8% {
+    opacity: 1;
+    scale: 0.04 0.04;
+  }
+
+  40%,
+  76% {
+    opacity: 1;
+    scale: 1 1;
+  }
+
+  88%,
+  100% {
+    opacity: 0;
+    scale: 1 1;
+  }
+}
+
+.filebrowser-preview[data-on="true"] .filebrowser-preview-box {
+  animation: fb-sweep 8s ease-in-out infinite;
+}
+
+/* Tiles under the box become selected as it reaches them, then clear with it. */
+@keyframes fb-select {
+  0%,
+  22% {
+    background-color: transparent;
+  }
+
+  30%,
+  76% {
+    background-color: var(--ip-violet-soft);
+  }
+
+  88%,
+  100% {
+    background-color: transparent;
+  }
+}
+
+.filebrowser-preview[data-on="true"]
+  .filebrowser-preview-tile[data-selectable="true"] {
+  animation: fb-select 8s ease-in-out infinite;
+  animation-delay: calc(var(--sel-i, 0) * 0.12s);
+}
+
+.filebrowser-preview[data-on="true"] .filebrowser-preview-window {
+  animation: ip-float 7s ease-in-out infinite;
+}
