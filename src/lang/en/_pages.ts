@@ -170,7 +170,7 @@ export const _pages = {
             },
             second: {
               title: "Releases that hold",
-              text: "3,705 changes shipped in the last year, none rolled back, and 74% needed no fix in their first 30 days. Every version gets its branch, a changelog and CI before it goes out.",
+              text: "3,705 changes shipped in the last year. 1 needed a quick recovery: fixed in a minute and out as a hotfix 30 minutes after I spotted it. 74% needed no fix in their first 30 days. Every version gets its branch, a changelog and CI before it goes out.",
             },
             third: {
               title: "Its own MCP server",
