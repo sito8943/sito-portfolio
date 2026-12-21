@@ -172,7 +172,7 @@ export const _pages: Resources["_pages"] = {
             },
             second: {
               title: "Releases que aguantan",
-              text: "3705 cambios publicados en el último año, ninguno revertido, y el 74% no necesitó ningún arreglo en sus primeros 30 días. Cada versión tiene su rama, su changelog y pasa CI antes de salir.",
+              text: "3705 cambios publicados en el último año. 1 necesitó una recuperación rápida: arreglado en un minuto y publicado como hotfix 30 minutos después de detectarlo. El 74% no necesitó ningún arreglo en sus primeros 30 días. Cada versión tiene su rama, su changelog y pasa CI antes de salir.",
             },
             third: {
               title: "Su propio servidor MCP",
