@@ -270,7 +270,7 @@ export const _pages: Resources["_pages"] = {
               },
               third: {
                 title: "Rápido con IA, fácil de deshacer",
-                text: "Construyo con Claude Code y Codex a diario. De 404 cambios publicados, 2 se revirtieron, en 45 minutos y en menos de 3 horas. El 70% no necesitó ningún arreglo en sus primeros 30 días.",
+                text: "Construyo con Claude Code y Codex a diario. De 405 cambios publicados, 2 se revirtieron, en 45 minutos y en menos de 3 horas, y 1 error se arregló en 32 minutos. El 70% no necesitó ningún arreglo en sus primeros 30 días.",
               },
             },
           },
