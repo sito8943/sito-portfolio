@@ -1,0 +1,168 @@
+@layer components {
+  /* Sito File Browser: reuses InternalPreview's palette and pieces, in an amber accent. */
+  .filebrowser-preview {
+    --ip-violet: #d9822b;
+    --ip-violet-soft: #fbead6;
+    --ip-chrome: #f3f3f2;
+    --ip-nav: #f7f7f6;
+    --ip-ink: #d9d9d6;
+    --ip-ink-soft: #e9e9e6;
+    --ip-title: #b4b4ae;
+  }
+
+  .filebrowser-preview[data-theme="dark"] {
+    --ip-violet: #f5a65b;
+    --ip-violet-soft: #3a2a18;
+    --ip-surface: #14161a;
+    --ip-chrome: #1b1e23;
+    --ip-nav: #171a1e;
+    --ip-ink: #343942;
+    --ip-ink-soft: #262a31;
+    --ip-title: #565d6b;
+  }
+
+  /* One window filling the piece. */
+  .filebrowser-preview-window {
+    @apply inset-0;
+  }
+
+  .filebrowser-preview-tabs {
+    @apply flex shrink-0 items-end border-b;
+    border-color: var(--ip-rule);
+    background-color: var(--ip-chrome);
+    gap: 0.8cqw;
+    padding: 1.2cqw 2cqw 0;
+  }
+
+  .filebrowser-preview-tab {
+    @apply flex items-center;
+    height: 3.6cqw;
+    padding: 0 1.4cqw;
+    border-radius: 1cqw 1cqw 0 0;
+    background-color: var(--ip-ink-soft);
+  }
+
+  .filebrowser-preview-tab[data-active="true"] {
+    background-color: var(--ip-surface);
+    box-shadow: inset 0 0.3cqw 0 var(--ip-violet);
+  }
+
+  .filebrowser-preview-tab .internal-preview-line {
+    @apply w-full;
+  }
+
+  .filebrowser-preview-body {
+    @apply flex min-h-0 flex-1;
+  }
+
+  .filebrowser-preview-sidebar {
+    @apply flex shrink-0 flex-col border-r;
+    border-color: var(--ip-rule);
+    background-color: var(--ip-nav);
+    width: 22%;
+    gap: 0.8cqw;
+    padding: 2cqw 1.4cqw;
+  }
+
+  .filebrowser-preview-place {
+    @apply flex items-center;
+    gap: 1cqw;
+    padding: 1cqw;
+    border-radius: 0.8cqw;
+  }
+
+  .filebrowser-preview-place[data-active="true"] {
+    background-color: var(--ip-violet-soft);
+  }
+
+  .filebrowser-preview-place-dot {
+    @apply block shrink-0;
+    width: 1.8cqw;
+    height: 1.8cqw;
+    border-radius: 0.5cqw;
+    background-color: var(--ip-title);
+  }
+
+  .filebrowser-preview-place[data-active="true"]
+    .filebrowser-preview-place-dot {
+    background-color: var(--ip-violet);
+  }
+
+  .filebrowser-preview-place .internal-preview-line {
+    @apply flex-none;
+  }
+
+  .filebrowser-preview-main {
+    @apply flex min-h-0 flex-1;
+    padding: 2.2cqw;
+  }
+
+  .filebrowser-preview-grid {
+    @apply relative grid min-h-0 flex-1 grid-cols-4 grid-rows-3;
+    gap: 1.6cqw;
+  }
+
+  .filebrowser-preview-tile {
+    @apply flex flex-col items-center justify-center;
+    gap: 1cqw;
+    border-radius: 1cqw;
+  }
+
+  .filebrowser-preview-tile[data-selectable="true"] {
+    /* Hover-less base look; the sweep tints it (animations.css). */
+    background-color: transparent;
+  }
+
+  .filebrowser-preview-icon {
+    @apply relative block;
+    width: 8.4cqw;
+    height: 6.2cqw;
+    border-radius: 0.9cqw;
+  }
+
+  /* Folder: a body with a tab on top. */
+  .filebrowser-preview-icon[data-kind="folder"] {
+    margin-top: 0.8cqw;
+    background-color: var(--ip-violet);
+  }
+
+  .filebrowser-preview-icon[data-kind="folder"]::before {
+    @apply absolute block;
+    content: "";
+    left: 0;
+    top: -1cqw;
+    width: 3.6cqw;
+    height: 1.6cqw;
+    border-radius: 0.8cqw 0.8cqw 0 0;
+    background-color: var(--ip-violet);
+  }
+
+  /* File: a page with a few lines. */
+  .filebrowser-preview-icon[data-kind="file"] {
+    width: 5.2cqw;
+    height: 7cqw;
+    border-radius: 0.8cqw;
+    background:
+      linear-gradient(var(--ip-ink), var(--ip-ink)) 22% 34% / 56% 0.5cqw
+        no-repeat,
+      linear-gradient(var(--ip-ink), var(--ip-ink)) 22% 54% / 56% 0.5cqw
+        no-repeat,
+      linear-gradient(var(--ip-ink), var(--ip-ink)) 22% 74% / 36% 0.5cqw
+        no-repeat,
+      var(--ip-ink-soft);
+    box-shadow: inset 0 0 0 1px var(--ip-rule);
+  }
+
+  /* Selection box: translucent accent fill, so the tiles under it stay visible. */
+  .filebrowser-preview-box {
+    @apply pointer-events-none absolute opacity-0;
+    left: 27%;
+    top: 5%;
+    width: 71%;
+    height: 58%;
+    border-radius: 0.8cqw;
+    transform-origin: top left;
+    background-color: color-mix(in srgb, var(--ip-violet) 18%, transparent);
+    box-shadow: inset 0 0 0 0.25cqw var(--ip-violet);
+  }
+}

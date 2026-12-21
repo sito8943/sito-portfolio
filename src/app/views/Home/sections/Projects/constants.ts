@@ -120,7 +120,7 @@ export const STAGES: Stage[] = [
   },
 ];
 
-/** Sito Universe: my own products. Wallet and Notas are drawn as skeletons, never shown (private data). */
+/** Sito Universe: my own products. Wallet, Notas and File Browser are drawn as skeletons, never shown (private data). */
 export const UNIVERSE_PRODUCTS: UniverseProduct[] = [
   {
     id: "sitoWallet",
@@ -144,6 +144,14 @@ export const UNIVERSE_PRODUCTS: UniverseProduct[] = [
     media: "bleed",
     image: sitoDeck,
     feature: "deck",
+  },
+  {
+    id: "sitoFileBrowser",
+    link: LINKS.SITO_FILE_BROWSER,
+    media: "brand",
+    image: "",
+    brand: { background: "#14161a", color: "#f5a65b" },
+    feature: "fileBrowser",
   },
 ];
 

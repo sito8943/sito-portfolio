@@ -194,6 +194,11 @@ export const _pages = {
             kind: "Presentations",
             text: "Presentations your AI agent writes straight into your team's library.",
           },
+          sitoFileBrowser: {
+            title: "Sito File Browser",
+            kind: "Desktop app",
+            text: "A fast file browser for macOS, with tabs and remote folders. When I find a bug I fix it in about a minute and ship it as a hotfix.",
+          },
         },
       },
       stages: {
@@ -269,7 +274,7 @@ export const _pages = {
               },
               third: {
                 title: "Fast with AI, easy to undo",
-                text: "I build with Claude Code and Codex every day. Of 404 changes shipped, 2 were rolled back, in 45 minutes and in under 3 hours. 70% needed no fix in their first 30 days.",
+                text: "I build with Claude Code and Codex every day. Of 407 changes shipped, 3 needed a quick recovery, all within 32 minutes to 3 hours. 70% needed no fix in their first 30 days.",
               },
             },
           },

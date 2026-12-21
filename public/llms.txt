@@ -20,6 +20,7 @@ The site is a single page per language. Sections: about, what I do, stack, proje
 - [Sito Wallet](https://wallet.sito8943.com/): personal finance, on web and mobile
 - [Sito Notas](https://notas.sito8943.com/): quick, private notes that also work offline
 - [Sito Presentation Deck](https://deck.sito8943.com/): presentations your AI agent writes straight into your team's library
+- [Sito File Browser](https://github.com/sito8943/sito-file-browser): a fast macOS file browser with tabs and remote folders
 
 ## Contact
 
